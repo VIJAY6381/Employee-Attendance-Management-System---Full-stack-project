@@ -1,0 +1,149 @@
+.et-page {
+    min-height: 83vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: relative;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 0px;
+}
+
+.et-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.03)" points="0,0 1000,300 1000,1000 0,700"/><circle fill="rgba(255,255,255,0.02)" cx="800" cy="200" r="200"/></svg>');
+    background-size: cover;
+    pointer-events: none;
+}
+
+
+
+
+.employee-details {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 550px;
+    width: 100%;
+    margin: 40px auto;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding: 25px 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.employee-details h2 {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.employee-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    
+    
+}
+
+.info-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background: #f4f6f8;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.info-row .label {
+    font-weight: 600;
+}
+
+.attendance-history {
+    margin-top: 25px;
+}
+
+.attendance-history h3 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow-x: auto;
+}
+
+.attendance-table th,
+.attendance-table td {
+    padding: 12px 10px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.attendance-table th {
+    background-color: #4a90e2;
+    color: #fff;
+    font-weight: 600;
+}
+
+.attendance-table tr{
+    background-color: #e0f0ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .employee-details {
+        max-width: 90%;
+        padding: 20px;
+    }
+
+    .info-row {
+        grid-template-columns: 1fr 1fr;
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .attendance-table th,
+    .attendance-table td {
+        font-size: 13px;
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .employee-details {
+        padding: 15px;
+    }
+
+    .info-row {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        padding: 8px 10px;
+    }
+
+    .info-row .label {
+        font-weight: 600;
+    }
+}

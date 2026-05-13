@@ -1,0 +1,94 @@
+General navbar styling
+.navbar {
+    padding: 0.8rem 1rem;
+    border-radius: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: rgba(102, 126, 234, 0.9);
+    padding: 15px 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Brand styling */
+.navbar-brand {
+
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Buttons inside navbar */
+.navbar .btn {
+    margin: 0 0.25rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar .btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Responsive handling */
+@media (max-width: 768px) {
+    .navbar .container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar .btn {
+        margin: 0.25rem 0;
+        width: 100%;
+    }
+}
+
+/* Shadow and background */
+.navbar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Button colors for consistency */
+.btn-light {
+    color: #333;
+    background-color: #f8f9fa;
+    border: none;
+}
+
+.btn-warning {
+    color: #fff;
+    background-color: #f0ad4e;
+    border: none;
+}
+
+.btn-info {
+    color: #fff;
+    background-color: #5bc0de;
+    border: none;
+}
+
+.btn-success {
+    color: #fff;
+    background-color: #5cb85c;
+    border: none;
+}
+
+.btn-dark {
+    color: #fff;
+    background-color: #343a40;
+    border: none;
+}
+
+.btn-danger {
+    color: #fff;
+    background-color: #d9534f;
+    border: none;
+}

@@ -1,0 +1,162 @@
+/* EmployeeList.css */
+.lt-page {
+    min-height: 83vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: relative;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.lt-page::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><polygon fill="rgba(255,255,255,0.03)" points="0,0 1000,300 1000,1000 0,700"/><circle fill="rgba(255,255,255,0.02)" cx="800" cy="200" r="200"/></svg>');
+ background-size: cover;
+    pointer-events: none;
+}
+
+.ui-card {
+    max-width: 900px;
+    width: 100%;
+    margin: 40px auto;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    padding: 25px 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ui-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+h1 {
+    text-align: center;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto 20px auto;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+}
+
+.muted {
+    text-align: center;
+    color: #555;
+    font-weight: 500;
+    padding: 20px 0;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table.table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+table.table th,
+table.table td {
+    padding: 12px 10px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table.table th {
+    background-color: #4a90e2;
+    color: #fff;
+    font-weight: 600;
+}
+
+table.table tr:hover {
+    background-color: #e0f0ff;
+}
+
+.btn-elevated {
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #f39c12, #d35400);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+}
+
+.btn-warning:hover {
+    background: linear-gradient(135deg, #d35400, #e67e22);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .ui-card {
+        max-width: 95%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    select {
+        max-width: 100%;
+    }
+
+    table.table th,
+    table.table td {
+        font-size: 13px;
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.4rem;
+    }
+
+    table.table th,
+    table.table td {
+        font-size: 12px;
+        padding: 8px 6px;
+    }
+
+    .btn-elevated {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
